@@ -1,4 +1,4 @@
-# Welcome to the monitoring POC (proof-of-concept) wikw
+# Welcome to the monitoring POC (proof-of-concept) wiki
 
 ## What is this?
 
