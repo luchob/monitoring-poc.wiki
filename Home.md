@@ -11,3 +11,6 @@ This is a small project which is the foundation for my lecture for the [jPrime](
 
 Basically a nice start will be to visit the lecture in Sofia Tech part or watch it online (if possible). The next step is to get everything up and running and experiment with Prometheus and Grafana by yourself. Each component is described in a separate chapter in this wiki. I recommend to get started with the toolbox.
 
+* [Toolbox](tool-box)
+* [Demo service](demo-service)
+
