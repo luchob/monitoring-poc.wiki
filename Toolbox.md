@@ -23,5 +23,7 @@ Replace all occurrences of `host.docker.internal` with the IP of your host (wifi
 # Location of the tools
 
 [Prometheus backend](http://localhost:9090/graph)
+
 [Grafana backend](http://localhost:3000/login) - credentials - admin/admin
+
 [Alert manager](http://localhost:9093/)
