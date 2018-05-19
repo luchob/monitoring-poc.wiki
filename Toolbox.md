@@ -13,7 +13,7 @@ The local ports which are allocated by the tools are 9090, 3000 and 9093.
 
 This must be fairly easy. Navigate to the toolbox folder and execute:
 
-toolbox$ docker-compose -f docker-compose.yml up
+`toolbox$ docker-compose -f docker-compose.yml up`
 
 # Linux
 
